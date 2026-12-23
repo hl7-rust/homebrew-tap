@@ -1,7 +1,7 @@
 class Hl7 < Formula
   desc "Read, query, check, edit, convert, and fake HL7 v2 messages"
   homepage "https://hl7-rust.github.io/"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -14,23 +14,23 @@ class Hl7 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.0/hl7-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a56ea98bb28d6a3558d0072fd548e0c88f1b09e341790a01e8284687a4f4aad8"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.1/hl7-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "da7db933b0c6f69f3e0463d9badcfca5e79c05bc20ebf173e17aa611fe1de390"
     end
     on_intel do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.0/hl7-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c86ede9dfcf0a6e3d9285b0c2cc38ace2366f86eb8e11257eab5f43319821381"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.1/hl7-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1b405865c2fd0496cc7a6dda75f29dba04a638a5713df53dbc752ea415522d4c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.0/hl7-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "12971c4bc7ca096852036783389648493f706fbf4f87087fa529f1fb1e855be0"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.1/hl7-0.3.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d15d74d37efe8029a623f919e4872b2a5abbed1e8336b48a36be80f6fb7cc332"
     end
     on_intel do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.0/hl7-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6b03aa97066cb53ff09ea472fb9ec9dc3b9b1aa8944afadc0e3eb2939298925f"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.3.1/hl7-0.3.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a2dd0b85b15bb06e6f6f398bd6d04dac390accd8dbc720da93ab78a23feaefc2"
     end
   end
 
