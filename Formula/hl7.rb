@@ -12,6 +12,14 @@ class Hl7 < Formula
     "CC-BY-SA-4.0",
   ]
 
+  bottle do
+    root_url "https://github.com/hl7-rust/homebrew-tap/releases/download/hl7-0.4.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "24bbbeca4269b7a2c766faff88f01e3b3d3306b62fc220fb07a631a89be01037"
+    sha256 cellar: :any_skip_relocation, big_sur:       "80cad88d16b21863b4df8531291acd33e883a99bdf624934733ddfb0c54666a2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "7d181d016f9f92d65a96ec23d744401582c29fb416802f90e72d91918f2397ee"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c7bfcfbd477ba6d94c477015f06aa0b5076e618ee4e8b622793005e92efed807"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.4.0/hl7-0.4.0-aarch64-apple-darwin.tar.gz"
