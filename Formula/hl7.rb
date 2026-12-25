@@ -1,7 +1,7 @@
 class Hl7 < Formula
   desc "Read, query, check, edit, convert, and fake HL7 v2 messages"
   homepage "https://hl7-rust.github.io/"
-  version "0.4.1"
+  version "0.5.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -13,32 +13,32 @@ class Hl7 < Formula
   ]
 
   bottle do
-    root_url "https://github.com/hl7-rust/homebrew-tap/releases/download/hl7-0.4.1"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "6ea07d2e3615c87a153cb4feec8c87a0737d60ff488e047fb08ead10544027d0"
-    sha256 cellar: :any_skip_relocation, big_sur:       "f74b6d6e08154ef43c6ee3e1b08c2eb5d404e8682bf27ca3be04b0acc2b2554b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "97bf1247e8b245a201748c4b556b1941362dc4da1b0a36fa3dfe74307724bfe8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "7dfa4fa7686549983dac70513f2cd847ffa1cfcada5ff328ab122d66d24a55ce"
+    root_url "https://github.com/hl7-rust/homebrew-tap/releases/download/hl7-0.5.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "a6339e024fe1e7b7679a75291d9b96a8bda0a32dcbc7b51d313396418e68c32b"
+    sha256 cellar: :any_skip_relocation, big_sur:       "706722efbd95438463cd362bc0d9d11b29508383aab74cfbf55ca327891fe68d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "f8f3af97d0cac1b2df139c8dbb0d540665c9bcb2552cb7a041be4bb490e5151a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "32b08984fe71ba788d12ca04d19c3a9cfbbc24edc43ff6b9900dcf33903d0d32"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.4.1/hl7-0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c501128a602b4fb114a792119cdb7939a154984e7f1044b8851c9e9e17a6f971"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.5.0/hl7-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9bafa054d6bce52e27dfb0d85990368f69e4b9ff2ea9b27ff5717e764c7ac154"
     end
     on_intel do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.4.1/hl7-0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "a36223f5e8e2aa621cfad97e85ea5944bc234cf2ee61d1457b4d854b1b172ab1"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.5.0/hl7-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "200d4200dcf7b474583823981e624045a22e32d17929a10c572c5fb0c308d4fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.4.1/hl7-0.4.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9a27924272def712a514dd39ea169d22c1ae6dbf24727f7c27980473423231a1"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.5.0/hl7-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "271194cf00d8b18bc57d215b7efa30c478ab42e3030a9d794b6f0b55108a8f30"
     end
     on_intel do
-      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.4.1/hl7-0.4.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cdd2ebddef2d77fe1d14d64a5091a87e4f8b366f5fea79c0d84a810d089f81bb"
+      url "https://github.com/hl7-rust/hl7-rust/releases/download/hl7-cli-v0.5.0/hl7-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fb5f854301e3e4e1288fb4239fa70e666d5f372bd8771baf971fde8ff823a69c"
     end
   end
 
